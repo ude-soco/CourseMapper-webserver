@@ -68,7 +68,7 @@ class MoocCentralCourseEmbedding:
     def __init__(self):
         self.mooccentral_db = MoocCentralConnection()
         self.mooccentral_driver = self.mooccentral_db.driver
-        self.model = SentenceTransformer("all-mpnet-base-v2")
+        self.model = None
 
     # ---------------------------------------------------
     # close database connection
@@ -162,6 +162,9 @@ class MoocCentralCourseEmbedding:
 
         if len(name_dict) == 0:
             return {}
+
+        if self.model is None:
+            self.model = SentenceTransformer("all-mpnet-base-v2")
 
         ids = list(name_dict.keys())
         texts = list(name_dict.values())

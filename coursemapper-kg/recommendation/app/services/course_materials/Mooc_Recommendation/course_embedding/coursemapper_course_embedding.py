@@ -72,8 +72,7 @@ class CourseMapperCourseEmbedding:
         self.coursemapper_driver = self.coursemapper_db.driver
         # MongoDB
         self.materials = self.mongodb_db.get_collection("materials")
-       
-        self.model = SentenceTransformer("all-mpnet-base-v2")
+        self.model = None
 
     def close(self):
         self.coursemapper_db.close()
@@ -156,6 +155,9 @@ class CourseMapperCourseEmbedding:
 
         if len(name_dict) == 0:
             return {}
+
+        if self.model is None:
+            self.model = SentenceTransformer("all-mpnet-base-v2")
 
         ids = list(name_dict.keys())
         texts = list(name_dict.values())
