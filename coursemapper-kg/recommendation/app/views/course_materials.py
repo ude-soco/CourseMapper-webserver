@@ -287,7 +287,7 @@ def get_MOOC_recommendations(job):
     start_time = time.time()
     data_service._construct_user_MOOC(user_id=user_id)
     end_time = time.time()
-    print("Get User_MOOC model Execution time: ", end_time - start_time, flush=True)
+    print("Get total generation time of embeddings: ", end_time - start_time, flush=True)
 
     # Step 4:
     # Get top-20 recommended MOOCcourses 
