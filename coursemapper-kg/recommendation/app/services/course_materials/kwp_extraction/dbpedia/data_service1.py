@@ -292,7 +292,7 @@ class RecService:
 
             # Print the detailed recommendation list in terminal.
             # This does not change the returned data.
-            recommendation_list.print_detailed_recommendations(mooc_recommendations)
+            # recommendation_list.print_detailed_recommendations(mooc_recommendations)
 
         finally:
             recommendation_list.close()
