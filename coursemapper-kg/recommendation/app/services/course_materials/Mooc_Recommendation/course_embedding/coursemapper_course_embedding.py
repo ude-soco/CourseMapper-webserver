@@ -138,6 +138,10 @@ class CourseMapperCourseEmbedding:
         # Return the dictionary in the format course_id -> course_name.
         return courses_id_to_name_dict
 
+   # ---------------------------------------------------
+    # get course nodes which have no course embedding attribute
+    # ---------------------------------------------------
+    
     def get_courses_missing_embeddings(self):
         with self.coursemapper_driver.session() as session:
             result = session.run("""
