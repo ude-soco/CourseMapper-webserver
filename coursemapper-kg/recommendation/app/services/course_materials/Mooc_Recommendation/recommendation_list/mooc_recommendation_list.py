@@ -67,6 +67,7 @@ Returned mooccentral recommended course format:
 ]
 """
 
+import time
 
 import numpy as np
 import textwrap
@@ -76,6 +77,12 @@ from ..database_connection.mooccentral_connection import MoocCentralConnection
 
 
 class MOOCRecommendationList:
+    # Cache for MoocCentral candidate courses to avoid repeated database queries
+    _mooccentral_candidate_cache = None
+
+    # Cache time and TTL (time-to-life - 1hour) for MoocCentral candidate courses
+    _mooccentral_candidate_cache_time = 0.0
+    _mooccentral_candidate_cache_ttl_seconds = 3600
 
     # Initialize two Neo4j database connections.
     def __init__(self):
@@ -165,6 +172,26 @@ class MOOCRecommendationList:
 
     #  Read all MoocCentral courses with course_embedding.
     def get_mooccentral_candidate_courses(self):
+        # The class variable is used to access the cache
+        cache_owner = type(self) 
+        
+        now = time.monotonic()
+
+        # If the cache is valid, return the cached MoocCentral candidates
+        if (
+            cache_owner._mooccentral_candidate_cache is not None
+            and now - cache_owner._mooccentral_candidate_cache_time
+            < cache_owner._mooccentral_candidate_cache_ttl_seconds
+        ):
+            print(
+                "Using cached MoocCentral candidates: "
+                f"{len(cache_owner._mooccentral_candidate_cache)} courses",
+                flush=True,
+            )
+            return cache_owner._mooccentral_candidate_cache
+
+        # If the cache is invalid or expired, query the database for MoocCentral candidates and update the cache
+        print("Loading MoocCentral candidates from Neo4j", flush=True)
         mooccentral_candidates = []
 
         with self.mooccentral_connection.get_session() as session:
@@ -186,7 +213,14 @@ class MOOCRecommendationList:
                     "embedding": self.string_to_array(record["embedding"])
                 })
 
+        cache_owner._mooccentral_candidate_cache = mooccentral_candidates
+        cache_owner._mooccentral_candidate_cache_time = time.monotonic()
         return mooccentral_candidates
+
+    @classmethod
+    def clear_mooccentral_candidate_cache(cls):
+        cls._mooccentral_candidate_cache = None
+        cls._mooccentral_candidate_cache_time = 0.0
 
     # Merge candidate courses from both MoocCentral and CourseMapper neo4j database.
     def get_all_candidate_courses(self, user_id):

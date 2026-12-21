@@ -6,40 +6,40 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_4437448917351681641"
         ],
-        "raw_score": 3.6111111111111107,
+        "raw_score": 4.972222222222222,
         "normalized_scores": {
-          "min_max_interpolation": 0.43548387096774194,
-          "z_score_k2": 0.6508150901581644,
-          "z_score_k3": 0.6005433934387763
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -49,7 +49,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 93,
+        "total_activity_count": 116,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -57,40 +57,40 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_1322190036426351578"
         ],
-        "raw_score": 3.6111111111111107,
+        "raw_score": 4.972222222222222,
         "normalized_scores": {
-          "min_max_interpolation": 0.43548387096774194,
-          "z_score_k2": 0.6508150901581644,
-          "z_score_k3": 0.6005433934387763
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -100,7 +100,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 93,
+        "total_activity_count": 116,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -108,40 +108,40 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_6393900464369835028"
         ],
-        "raw_score": 3.6388888888888884,
+        "raw_score": 5,
         "normalized_scores": {
-          "min_max_interpolation": 0.44354838709677413,
-          "z_score_k2": 0.6583873959401643,
-          "z_score_k3": 0.6055915972934428
+          "min_max_interpolation": 0.5576923076923078,
+          "z_score_k2": 0.6893726807564212,
+          "z_score_k3": 0.6262484538376142
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -151,54 +151,54 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 94,
+        "total_activity_count": 117,
         "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
         ],
         "course_names": [
-          "Boba's Course",
-          "Test"
+          "Test",
+          "Boba's Course"
         ]
       },
       "Syrup": {
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1243393292253707102"
         ],
-        "raw_score": 3.6388888888888884,
+        "raw_score": 5,
         "normalized_scores": {
-          "min_max_interpolation": 0.44354838709677413,
-          "z_score_k2": 0.6583873959401643,
-          "z_score_k3": 0.6055915972934428
+          "min_max_interpolation": 0.5576923076923078,
+          "z_score_k2": 0.6893726807564212,
+          "z_score_k3": 0.6262484538376142
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -208,40 +208,40 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 94,
+        "total_activity_count": 117,
         "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
         ],
         "course_names": [
-          "Boba's Course",
-          "Test"
+          "Test",
+          "Boba's Course"
         ]
       },
       "Starch": {
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1226771685633126096"
         ],
-        "raw_score": 5.555555555555555,
+        "raw_score": 6.916666666666666,
         "normalized_scores": {
           "min_max_interpolation": 1,
           "z_score_k2": 1,
-          "z_score_k3": 0.9539176632654377
+          "z_score_k3": 0.8908907823883595
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G2_A1",
@@ -260,16 +260,16 @@
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -279,54 +279,54 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 104,
+        "total_activity_count": 127,
         "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
         ],
         "course_names": [
-          "Boba's Course",
-          "Test"
+          "Test",
+          "Boba's Course"
         ]
       },
       "Black tea": {
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_7756810032704245592"
         ],
-        "raw_score": 3.6388888888888884,
+        "raw_score": 5,
         "normalized_scores": {
-          "min_max_interpolation": 0.44354838709677413,
-          "z_score_k2": 0.6583873959401643,
-          "z_score_k3": 0.6055915972934428
+          "min_max_interpolation": 0.5576923076923078,
+          "z_score_k2": 0.6893726807564212,
+          "z_score_k3": 0.6262484538376142
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -336,54 +336,54 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 94,
+        "total_activity_count": 117,
         "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
         ],
         "course_names": [
-          "Boba's Course",
-          "Test"
+          "Test",
+          "Boba's Course"
         ]
       },
       "Tapioca pearl": {
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_4303665753929157511"
         ],
-        "raw_score": 3.6111111111111107,
+        "raw_score": 4.972222222222222,
         "normalized_scores": {
-          "min_max_interpolation": 0.43548387096774194,
-          "z_score_k2": 0.6508150901581644,
-          "z_score_k3": 0.6005433934387763
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -393,7 +393,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 93,
+        "total_activity_count": 116,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -401,40 +401,40 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_3073544699829939903"
         ],
-        "raw_score": 3.6388888888888884,
+        "raw_score": 5,
         "normalized_scores": {
-          "min_max_interpolation": 0.44354838709677413,
-          "z_score_k2": 0.6583873959401643,
-          "z_score_k3": 0.6055915972934428
+          "min_max_interpolation": 0.5576923076923078,
+          "z_score_k2": 0.6893726807564212,
+          "z_score_k3": 0.6262484538376142
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -444,54 +444,427 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 94,
+        "total_activity_count": 117,
         "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
         ],
         "course_names": [
-          "Boba's Course",
-          "Test"
+          "Test",
+          "Boba's Course"
         ]
       },
       "Maturity": {
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_6462962604161108366"
         ],
-        "raw_score": 3.6111111111111107,
+        "raw_score": 4.972222222222222,
         "normalized_scores": {
-          "min_max_interpolation": 0.43548387096774194,
-          "z_score_k2": 0.6508150901581644,
-          "z_score_k3": 0.6005433934387763
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
         },
         "activities_breakdown": [
           {
             "activity_id": "G1_A2",
             "activity_name": "User views recommended article",
-            "count": 1,
+            "count": 2,
             "weight": 0.19444444444444445,
-            "contribution": 0.19444444444444445
+            "contribution": 0.3888888888888889
           },
           {
             "activity_id": "G1_A3",
             "activity_name": "User views recommended Videos",
-            "count": 3,
+            "count": 6,
             "weight": 0.19444444444444445,
-            "contribution": 0.5833333333333334
+            "contribution": 1.1666666666666667
           },
           {
             "activity_id": "G7_A1",
             "activity_name": "View Recommended Concepts",
-            "count": 13,
+            "count": 15,
             "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
+            "contribution": 0.8333333333333333
           },
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 116,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Data and information visualization": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_3291954897897738052"
+        ],
+        "raw_score": 4.972222222222222,
+        "normalized_scores": {
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G1_A2",
+            "activity_name": "User views recommended article",
+            "count": 2,
+            "weight": 0.19444444444444445,
+            "contribution": 0.3888888888888889
+          },
+          {
+            "activity_id": "G1_A3",
+            "activity_name": "User views recommended Videos",
+            "count": 6,
+            "weight": 0.19444444444444445,
+            "contribution": 1.1666666666666667
+          },
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 116,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Self-regulated learning": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_1941167088877282624"
+        ],
+        "raw_score": 4.972222222222222,
+        "normalized_scores": {
+          "min_max_interpolation": 0.5512820512820514,
+          "z_score_k2": 0.683619586657492,
+          "z_score_k3": 0.6224130577716613
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G1_A2",
+            "activity_name": "User views recommended article",
+            "count": 2,
+            "weight": 0.19444444444444445,
+            "contribution": 0.3888888888888889
+          },
+          {
+            "activity_id": "G1_A3",
+            "activity_name": "User views recommended Videos",
+            "count": 6,
+            "weight": 0.19444444444444445,
+            "contribution": 1.1666666666666667
+          },
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 116,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Tea": {
+        "concept_ids": [
+          "6a96003938e8af141b2bcad0_concept_6859555484626450240"
+        ],
+        "raw_score": 5.194444444444444,
+        "normalized_scores": {
+          "min_max_interpolation": 0.6025641025641025,
+          "z_score_k2": 0.7296443394489258,
+          "z_score_k3": 0.6530962262992839
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G2_A1",
+            "activity_name": "User views related Concepts in Material KG",
+            "count": 9,
+            "weight": 0.19444444444444445,
+            "contribution": 1.75
+          },
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in multiple courses teaching this concept",
+            "count": 2,
+            "weight": 0.027777777777777776,
+            "contribution": 0.05555555555555555
+          }
+        ],
+        "total_activity_count": 118,
+        "course_ids": [
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
+        ],
+        "course_names": [
+          "Test",
+          "Boba's Course"
+        ]
+      },
+      "Taiwan": {
+        "concept_ids": [
+          "6a96003938e8af141b2bcad0_concept_3974085458675176754"
+        ],
+        "raw_score": 4.361111111111111,
+        "normalized_scores": {
+          "min_max_interpolation": 0.41025641025641024,
+          "z_score_k2": 0.5570515164810483,
+          "z_score_k3": 0.5380343443206989
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G2_A1",
+            "activity_name": "User views related Concepts in Material KG",
+            "count": 9,
+            "weight": 0.19444444444444445,
+            "contribution": 1.75
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in multiple courses teaching this concept",
+            "count": 2,
+            "weight": 0.027777777777777776,
+            "contribution": 0.05555555555555555
+          }
+        ],
+        "total_activity_count": 103,
+        "course_ids": [
+          "6a5a0aecd2fc97cf33b42175",
+          "6a95f39438e8af141b2bc72b"
+        ],
+        "course_names": [
+          "Test",
+          "Boba's Course"
+        ]
+      },
+      "Social computing": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_1241550187536201684"
+        ],
+        "raw_score": 3.416666666666666,
+        "normalized_scores": {
+          "min_max_interpolation": 0.19230769230769226,
+          "z_score_k2": 0.3614463171174538,
+          "z_score_k3": 0.4076308780783025
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 108,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Bubble tea": {
+        "concept_ids": [
+          "6a96003938e8af141b2bcad0_concept_7102192561268550222"
+        ],
+        "raw_score": 3.416666666666666,
+        "normalized_scores": {
+          "min_max_interpolation": 0.19230769230769226,
+          "z_score_k2": 0.3614463171174538,
+          "z_score_k3": 0.4076308780783025
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 108,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Taiwanese people": {
+        "concept_ids": [
+          "6a96003938e8af141b2bcad0_concept_3135758739096965584"
+        ],
+        "raw_score": 3.416666666666666,
+        "normalized_scores": {
+          "min_max_interpolation": 0.19230769230769226,
+          "z_score_k2": 0.3614463171174538,
+          "z_score_k3": 0.4076308780783025
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 108,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Peace": {
+        "concept_ids": [
+          "6aa2e8539d29382d65707024_concept_2661791347627790206"
+        ],
+        "raw_score": 3.416666666666666,
+        "normalized_scores": {
+          "min_max_interpolation": 0.19230769230769226,
+          "z_score_k2": 0.3614463171174538,
+          "z_score_k3": 0.4076308780783025
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G7_A1",
+            "activity_name": "View Recommended Concepts",
+            "count": 15,
+            "weight": 0.05555555555555555,
+            "contribution": 0.8333333333333333
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 108,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Learning": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_2106895782145941841"
+        ],
+        "raw_score": 2.583333333333333,
+        "normalized_scores": {
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 92,
+            "weight": 0.027777777777777776,
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -505,294 +878,23 @@
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
-      "Tea": {
-        "concept_ids": [
-          "6a96003938e8af141b2bcad0_concept_6859555484626450240"
-        ],
-        "raw_score": 4.611111111111111,
-        "normalized_scores": {
-          "min_max_interpolation": 0.7258064516129031,
-          "z_score_k2": 0.9234180983101603,
-          "z_score_k3": 0.7822787322067736
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G2_A1",
-            "activity_name": "User views related Concepts in Material KG",
-            "count": 9,
-            "weight": 0.19444444444444445,
-            "contribution": 1.75
-          },
-          {
-            "activity_id": "G7_A1",
-            "activity_name": "View Recommended Concepts",
-            "count": 13,
-            "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in multiple courses teaching this concept",
-            "count": 2,
-            "weight": 0.027777777777777776,
-            "contribution": 0.05555555555555555
-          }
-        ],
-        "total_activity_count": 99,
-        "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
-        ],
-        "course_names": [
-          "Boba's Course",
-          "Test"
-        ]
-      },
-      "Taiwan": {
-        "concept_ids": [
-          "6a96003938e8af141b2bcad0_concept_3974085458675176754"
-        ],
-        "raw_score": 3.8888888888888884,
-        "normalized_scores": {
-          "min_max_interpolation": 0.5161290322580645,
-          "z_score_k2": 0.7265381479781632,
-          "z_score_k3": 0.6510254319854422
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G2_A1",
-            "activity_name": "User views related Concepts in Material KG",
-            "count": 9,
-            "weight": 0.19444444444444445,
-            "contribution": 1.75
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in multiple courses teaching this concept",
-            "count": 2,
-            "weight": 0.027777777777777776,
-            "contribution": 0.05555555555555555
-          }
-        ],
-        "total_activity_count": 86,
-        "course_ids": [
-          "6a95f39438e8af141b2bc72b",
-          "6a5a0aecd2fc97cf33b42175"
-        ],
-        "course_names": [
-          "Boba's Course",
-          "Test"
-        ]
-      },
-      "Social computing": {
-        "concept_ids": [
-          "6a747ae31d9ace9b9a93a55c_concept_1241550187536201684"
-        ],
-        "raw_score": 2.833333333333333,
-        "normalized_scores": {
-          "min_max_interpolation": 0.20967741935483872,
-          "z_score_k2": 0.4387905282621675,
-          "z_score_k3": 0.45919368550811174
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G7_A1",
-            "activity_name": "View Recommended Concepts",
-            "count": 13,
-            "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 89,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Bubble tea": {
-        "concept_ids": [
-          "6a96003938e8af141b2bcad0_concept_7102192561268550222"
-        ],
-        "raw_score": 2.833333333333333,
-        "normalized_scores": {
-          "min_max_interpolation": 0.20967741935483872,
-          "z_score_k2": 0.4387905282621675,
-          "z_score_k3": 0.45919368550811174
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G7_A1",
-            "activity_name": "View Recommended Concepts",
-            "count": 13,
-            "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 89,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Taiwanese people": {
-        "concept_ids": [
-          "6a96003938e8af141b2bcad0_concept_3135758739096965584"
-        ],
-        "raw_score": 2.833333333333333,
-        "normalized_scores": {
-          "min_max_interpolation": 0.20967741935483872,
-          "z_score_k2": 0.4387905282621675,
-          "z_score_k3": 0.45919368550811174
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G7_A1",
-            "activity_name": "View Recommended Concepts",
-            "count": 13,
-            "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 89,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Peace": {
-        "concept_ids": [
-          "6aa2e8539d29382d65707024_concept_2661791347627790206"
-        ],
-        "raw_score": 2.833333333333333,
-        "normalized_scores": {
-          "min_max_interpolation": 0.20967741935483872,
-          "z_score_k2": 0.4387905282621675,
-          "z_score_k3": 0.45919368550811174
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G7_A1",
-            "activity_name": "View Recommended Concepts",
-            "count": 13,
-            "weight": 0.05555555555555555,
-            "contribution": 0.7222222222222222
-          },
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 89,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Learning": {
-        "concept_ids": [
-          "6a747ae31d9ace9b9a93a55c_concept_2106895782145941841"
-        ],
-        "raw_score": 2.1111111111111107,
-        "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 76,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
       "Teahouse": {
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_6707066453942669842"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -802,7 +904,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -810,19 +912,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_8967551232245040233"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -832,7 +934,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a95f39438e8af141b2bc72b",
         "course_name": "Boba's Course"
       },
@@ -840,19 +942,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1344542051495921422"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -862,7 +964,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a95f39438e8af141b2bc72b",
         "course_name": "Boba's Course"
       },
@@ -870,19 +972,19 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_3389415342335614082"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -892,7 +994,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a95f39438e8af141b2bc72b",
         "course_name": "Boba's Course"
       },
@@ -900,19 +1002,19 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_5417567931578632526"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -922,7 +1024,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a95f39438e8af141b2bc72b",
         "course_name": "Boba's Course"
       },
@@ -930,19 +1032,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_2357262140399904539"
         ],
-        "raw_score": 2.1111111111111107,
+        "raw_score": 2.583333333333333,
         "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
+          "min_max_interpolation": 0.14540337711069415,
+          "z_score_k2": 0.18885349414957636,
+          "z_score_k3": 0.2925689960997176
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 75,
+            "count": 92,
             "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
+            "contribution": 2.5555555555555554
           },
           {
             "activity_id": "G10_A1",
@@ -952,69 +1054,9 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 76,
+        "total_activity_count": 93,
         "course_id": "6a95f39438e8af141b2bc72b",
         "course_name": "Boba's Course"
-      },
-      "Data and information visualization": {
-        "concept_ids": [
-          "6a747ae31d9ace9b9a93a55c_concept_3291954897897738052"
-        ],
-        "raw_score": 2.1111111111111107,
-        "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 76,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Self-regulated learning": {
-        "concept_ids": [
-          "6a747ae31d9ace9b9a93a55c_concept_1941167088877282624"
-        ],
-        "raw_score": 2.1111111111111107,
-        "normalized_scores": {
-          "min_max_interpolation": 0.1562302340290955,
-          "z_score_k2": 0.24191057793017046,
-          "z_score_k3": 0.3279403852867803
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G8_A1",
-            "activity_name": "User views a slide in LM",
-            "count": 75,
-            "weight": 0.027777777777777776,
-            "contribution": 2.083333333333333
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 76,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
       }
     }
   },
@@ -1025,11 +1067,11 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_4437448917351681641"
         ],
-        "raw_score": 5.861111111111111,
+        "raw_score": 6.277777777777778,
         "normalized_scores": {
           "min_max_interpolation": 0.9640718562874251,
-          "z_score_k2": 0.9422071017783619,
-          "z_score_k3": 0.794804734518908
+          "z_score_k2": 0.928806867491055,
+          "z_score_k3": 0.7858712449940367
         },
         "activities_breakdown": [
           {
@@ -1042,9 +1084,9 @@
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1054,7 +1096,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 73,
+        "total_activity_count": 88,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1062,41 +1104,11 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_1941167088877282624"
         ],
-        "raw_score": 4.5,
-        "normalized_scores": {
-          "min_max_interpolation": 0.6706586826347306,
-          "z_score_k2": 0.7628737431226535,
-          "z_score_k3": 0.675249162081769
-        },
-        "activities_breakdown": [
-          {
-            "activity_id": "G2_A1",
-            "activity_name": "User views related Concepts in Material KG",
-            "count": 23,
-            "weight": 0.19444444444444445,
-            "contribution": 4.472222222222222
-          },
-          {
-            "activity_id": "G10_A1",
-            "activity_name": "User enrolled in course teaching this concept",
-            "count": 1,
-            "weight": 0.027777777777777776,
-            "contribution": 0.027777777777777776
-          }
-        ],
-        "total_activity_count": 24,
-        "course_id": "6a5a0aecd2fc97cf33b42175",
-        "course_name": "Test"
-      },
-      "Social computing": {
-        "concept_ids": [
-          "6a747ae31d9ace9b9a93a55c_concept_1241550187536201684"
-        ],
-        "raw_score": 5.861111111111111,
+        "raw_score": 6.277777777777778,
         "normalized_scores": {
           "min_max_interpolation": 0.9640718562874251,
-          "z_score_k2": 0.9422071017783619,
-          "z_score_k3": 0.794804734518908
+          "z_score_k2": 0.928806867491055,
+          "z_score_k3": 0.7858712449940367
         },
         "activities_breakdown": [
           {
@@ -1109,9 +1121,9 @@
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1121,7 +1133,44 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 73,
+        "total_activity_count": 88,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Social computing": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_1241550187536201684"
+        ],
+        "raw_score": 6.277777777777778,
+        "normalized_scores": {
+          "min_max_interpolation": 0.9640718562874251,
+          "z_score_k2": 0.928806867491055,
+          "z_score_k3": 0.7858712449940367
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G2_A1",
+            "activity_name": "User views related Concepts in Material KG",
+            "count": 23,
+            "weight": 0.19444444444444445,
+            "contribution": 4.472222222222222
+          },
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 64,
+            "weight": 0.027777777777777776,
+            "contribution": 1.7777777777777777
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 88,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1129,11 +1178,11 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_1322190036426351578"
         ],
-        "raw_score": 6.027777777777778,
+        "raw_score": 6.444444444444445,
         "normalized_scores": {
           "min_max_interpolation": 1,
-          "z_score_k2": 0.9641662885525303,
-          "z_score_k3": 0.8094441923683536
+          "z_score_k2": 0.9501656322502083,
+          "z_score_k3": 0.8001104215001389
         },
         "activities_breakdown": [
           {
@@ -1153,9 +1202,9 @@
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1165,7 +1214,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 74,
+        "total_activity_count": 89,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1173,11 +1222,11 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_6393900464369835028"
         ],
-        "raw_score": 5.861111111111111,
+        "raw_score": 6.277777777777778,
         "normalized_scores": {
           "min_max_interpolation": 0.9640718562874251,
-          "z_score_k2": 0.9422071017783619,
-          "z_score_k3": 0.794804734518908
+          "z_score_k2": 0.928806867491055,
+          "z_score_k3": 0.7858712449940367
         },
         "activities_breakdown": [
           {
@@ -1190,9 +1239,9 @@
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1202,7 +1251,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 73,
+        "total_activity_count": 88,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1210,11 +1259,11 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_2661791347627790206"
         ],
-        "raw_score": 5.888888888888888,
+        "raw_score": 6.305555555555555,
         "normalized_scores": {
           "min_max_interpolation": 0.9700598802395208,
-          "z_score_k2": 0.9458669662407233,
-          "z_score_k3": 0.7972446441604822
+          "z_score_k2": 0.9323666616175805,
+          "z_score_k3": 0.788244441078387
         },
         "activities_breakdown": [
           {
@@ -1227,9 +1276,9 @@
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1239,7 +1288,7 @@
             "contribution": 0.05555555555555555
           }
         ],
-        "total_activity_count": 74,
+        "total_activity_count": 89,
         "course_ids": [
           "6a5a0aecd2fc97cf33b42175",
           "6aa2e7cb9d29382d65706f01"
@@ -1253,19 +1302,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_7102192561268550222"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1275,7 +1324,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1283,19 +1332,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_6859555484626450240"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1305,7 +1354,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1313,19 +1362,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_4303665753929157511"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1335,7 +1384,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1343,19 +1392,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_3135758739096965584"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1365,7 +1414,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1373,19 +1422,19 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_6462962604161108366"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1395,7 +1444,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1403,19 +1452,19 @@
         "concept_ids": [
           "6a747ae31d9ace9b9a93a55c_concept_2106895782145941841"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1425,7 +1474,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1433,19 +1482,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_3974085458675176754"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1455,7 +1504,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1463,19 +1512,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_6707066453942669842"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1485,7 +1534,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1493,19 +1542,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1243393292253707102"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1515,7 +1564,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1523,19 +1572,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1226771685633126096"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1545,7 +1594,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1553,19 +1602,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_7756810032704245592"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1575,7 +1624,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1583,19 +1632,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_3073544699829939903"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1605,7 +1654,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1613,19 +1662,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_8967551232245040233"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1635,7 +1684,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1643,19 +1692,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_1344542051495921422"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1665,7 +1714,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1673,19 +1722,19 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_3389415342335614082"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1695,7 +1744,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1703,19 +1752,19 @@
         "concept_ids": [
           "6aa2e8539d29382d65707024_concept_5417567931578632526"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1725,7 +1774,7 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       },
@@ -1733,19 +1782,19 @@
         "concept_ids": [
           "6a96003938e8af141b2bcad0_concept_2357262140399904539"
         ],
-        "raw_score": 1.3888888888888886,
+        "raw_score": 1.8055555555555554,
         "normalized_scores": {
-          "min_max_interpolation": 0.20699342056627484,
-          "z_score_k2": 0.3529689233381771,
-          "z_score_k3": 0.4019792822254514
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
         },
         "activities_breakdown": [
           {
             "activity_id": "G8_A1",
             "activity_name": "User views a slide in LM",
-            "count": 49,
+            "count": 64,
             "weight": 0.027777777777777776,
-            "contribution": 1.361111111111111
+            "contribution": 1.7777777777777777
           },
           {
             "activity_id": "G10_A1",
@@ -1755,7 +1804,37 @@
             "contribution": 0.027777777777777776
           }
         ],
-        "total_activity_count": 50,
+        "total_activity_count": 65,
+        "course_id": "6a5a0aecd2fc97cf33b42175",
+        "course_name": "Test"
+      },
+      "Data and information visualization": {
+        "concept_ids": [
+          "6a747ae31d9ace9b9a93a55c_concept_3291954897897738052"
+        ],
+        "raw_score": 1.8055555555555554,
+        "normalized_scores": {
+          "min_max_interpolation": 0.2772773037994806,
+          "z_score_k2": 0.355680013120444,
+          "z_score_k3": 0.4037866754136294
+        },
+        "activities_breakdown": [
+          {
+            "activity_id": "G8_A1",
+            "activity_name": "User views a slide in LM",
+            "count": 64,
+            "weight": 0.027777777777777776,
+            "contribution": 1.7777777777777777
+          },
+          {
+            "activity_id": "G10_A1",
+            "activity_name": "User enrolled in course teaching this concept",
+            "count": 1,
+            "weight": 0.027777777777777776,
+            "contribution": 0.027777777777777776
+          }
+        ],
+        "total_activity_count": 65,
         "course_id": "6a5a0aecd2fc97cf33b42175",
         "course_name": "Test"
       }
