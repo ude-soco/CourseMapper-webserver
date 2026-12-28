@@ -1,4 +1,4 @@
-<p *ngIf="error$ | async as error">{{ error }}</p>
+<p *ngIf="error$ | async as error">An Error occured while generating your recommendations, please try again later.</p>
 
 <!-- Loading state -->
 <div *ngIf="loading$ | async" class="flex justify-center items-center h-[400px] flex-col">
@@ -18,11 +18,11 @@
     [carouselItems]="getCourseCarouselObject(recommendations.slice(1, 6))"
     routerLink="/browse-recommendations"
   ></app-recommendation-carousel>
-
-  <app-recommendation-carousel
-    [carouselTitle]="'Favourites'"
-    [carouselItems]="(getCourseCarouselObject((favouriteRecommendations$ | async)) || []).slice(0, 5)"
-    routerLink="/favourite-recommendations"
-  ></app-recommendation-carousel>
   </ng-container>
 </ng-container>
+
+<app-recommendation-carousel
+  [carouselTitle]="'Favourites'"
+  [carouselItems]="(getCourseCarouselObject((favouriteRecommendations$ | async)) || []).slice(0, 5)"   
+  routerLink="/favourite-recommendations"  
+></app-recommendation-carousel>
