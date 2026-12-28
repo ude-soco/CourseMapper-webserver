@@ -22,9 +22,9 @@
         />
         {{ option.label }}
       </span>
-      <span class="text-sm text-gray-500"
-        >({{ counts[option.value] || 0 }})</span
-      >
+      <span class="text-sm text-gray-500" *ngIf="counts !== undefined">
+        ({{ counts[option.value] || 0 }})
+      </span>
     </label>
   </div>
 </details>

@@ -21,7 +21,7 @@ export class CheckboxFilterComponent {
   @Input() selectedValues: string[] = [];
 
   // Optional input to display counts next to each option
-  @Input() counts: Record<string, number> = {};
+  @Input() counts?: Record<string, number>;
 
   @Output() filterChange = new EventEmitter<CheckboxFilterChange>();
   @Output() onSelectAllEvent = new EventEmitter<void>();
