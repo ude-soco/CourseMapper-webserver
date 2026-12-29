@@ -6,7 +6,7 @@ import {
   filter,
   map,
   Observable,
-  take
+  take,
 } from 'rxjs';
 import { CourseRecommendation } from 'src/app/models/CourseRecommendation';
 import { MoocRecommendationsService } from 'src/app/services/rec-dashboard/mooc-recommendations.service';
@@ -45,6 +45,7 @@ interface FilterState {
 }
 
 // check if recommendation has MoocProperties (i.e., rating, duration, price, etc.)
+// necessary for type safety
 export function isMoocProperties(
   properties: CourseRecommendation['node_properties'],
 ): properties is MoocProperties {
@@ -89,7 +90,6 @@ function parseDuration(duration) {
   }
 
   if (/week|wk/i.test(duration)) {
-    console.log(value);
     return {
       value,
       unit: 'weeks',
@@ -116,51 +116,37 @@ function getDurationCategory(rec: CourseRecommendation) {
   }
   const { value, unit } = parseDuration(rec.node_properties.duration);
 
-  if (value === null) {
-    return 'Not given';
+  switch (unit) {
+    case 'hours':
+      if (value < 2) {
+        return 'lessThan2Hours';
+      }
+      if (value <= 10) {
+        return '2To10Hours';
+      }
+      if (value <= 20) {
+        return '10To20Hours';
+      }
+      return 'moreThan20Hours';
+
+    case 'weeks':
+      if (value <= 4) {
+        return '1To4Weeks';
+      }
+      return 'moreThan4Weeks';
+
+    case 'months':
+      if (value <= 3) {
+        return '1To3Months';
+      }
+      if (value <= 6) {
+        return '3To6Months';
+      }
+      return 'moreThan6Months';
+
+    default:
+      return 'Not given';
   }
-
-  if (unit === 'hours') {
-    if (value < 2) {
-      return 'lessThan2Hours';
-    }
-
-    if (value <= 10) {
-      return '2To10Hours';
-    }
-
-    if (value <= 20) {
-      return '10To20Hours';
-    }
-
-    return 'moreThan20Hours';
-  }
-
-  if (unit === 'weeks') {
-    if (value <= 4) {
-      return '1To4Weeks';
-    }
-
-    return 'moreThan4Weeks';
-  }
-
-  if (unit === 'months') {
-    if (value <= 3) {
-      return '1To3Months';
-    }
-
-    if (value <= 6) {
-      return '3To6Months';
-    }
-
-    return 'moreThan6Months';
-  }
-
-  if (unit === 'years') {
-    return 'moreThan6Months';
-  }
-
-  return 'Not given';
 }
 
 // Parse price string from recommendation object into a numeric value
@@ -231,6 +217,7 @@ export class BrowseRecommendationsPageComponent {
       }),
     );
 
+  // Platform and Category options objects for the filter checkboxes, with label and value properties
   readonly platformFilterOptions$ = this.availablePlatforms$.pipe(
     map((platforms) => platforms.map((value) => ({ value, label: value }))),
   );
@@ -327,7 +314,6 @@ export class BrowseRecommendationsPageComponent {
     this.filterState$,
   ]).pipe(
     map(([recommendations, sortBy, filters]) => {
-      console.log(filters);
       const filteredRecommendations = recommendations.filter((rec) => {
         const matchesPlatforms = getPlatformNames(rec).some((platform) =>
           filters.platforms.includes(platform),
@@ -340,8 +326,9 @@ export class BrowseRecommendationsPageComponent {
         );
 
         const matchesPrice =
-          isMoocProperties(rec.node_properties) &&
-          getPrice(rec) <= filters.maxPrice;
+          (isMoocProperties(rec.node_properties) &&
+            getPrice(rec) <= filters.maxPrice) ||
+          !isMoocProperties(rec.node_properties);
 
         return (
           matchesPlatforms && matchesCategory && matchesDuration && matchesPrice
@@ -538,10 +525,7 @@ export class BrowseRecommendationsPageComponent {
   }
 
   // Toggle the display of the score info overlay panel for a specific recommendation
-  toggleScoreInfo(info: {
-    event: Event;
-    panel: OverlayPanel
-  }): void {
+  toggleScoreInfo(info: { event: Event; panel: OverlayPanel }): void {
     const { event, panel } = info;
 
     if (this.activeScorePanel === panel && panel.overlayVisible) {
@@ -574,5 +558,4 @@ export class BrowseRecommendationsPageComponent {
     this.overviewPlacement =
       spaceOnRight >= 320 || spaceOnRight >= spaceOnLeft ? 'right' : 'left';
   }
-
 }
