@@ -6,8 +6,8 @@ import { BehaviorSubject, combineLatest, distinctUntilChanged, map } from 'rxjs'
 type FavouriteSortOption = 'dateAddedAscending' | 'dateAddedDescending' | 'nameAscending' | 'nameDescending';
 
 ` 
-Actual favouriting logic is handled in the FavouriteCourseButtonComponent, 
-this page just displays the list of favourited courses
+Adding favourites is handled in the FavouriteCourseButtonComponent, 
+this page displays the list of favourited courses and allows ussers to remove favourites, sort and search through them.
 `
 
 @Component({
