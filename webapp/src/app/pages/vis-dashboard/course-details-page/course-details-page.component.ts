@@ -50,7 +50,7 @@ export class CourseDetailsPageComponent implements OnInit {
   ) {}
 
   ngOnInit(): void {
-    // make sure recommendations are loaded before checking if this course is favourited
+    // make sure favourite recommendations are loaded before checking if this course is favourited
     this.favouriteRecommendationsService
       .getFavouriteRecommendations()
       .subscribe();
